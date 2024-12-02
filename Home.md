@@ -36,3 +36,14 @@ As ineficiências nos processos atuais aumentam os custos operacionais, afetando
 
 9. **Assegurar segurança e conformidade dos dados:**
    - Implementar padrões de segurança da informação para proteger os dados de técnicos, clientes e empresas.
+
+## Demonstração da Aplicação
+
+### Visão do Administrador
+![admin](https://github.com/user-attachments/assets/a1f1568c-f578-4369-a590-4694e04b4746)
+
+### Visão do Gestor
+![gestor](https://github.com/user-attachments/assets/560a8941-ba4b-4d9d-95f5-6ca8d6c66ab3)
+
+### Visão do Técnico
+![tecnico](https://github.com/user-attachments/assets/80a1e08a-21fb-4a4e-86e8-bfb68d2d9359)
