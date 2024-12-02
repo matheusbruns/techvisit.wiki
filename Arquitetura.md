@@ -43,7 +43,13 @@ Este diagrama representa a **Visão de Contêiner** do sistema TechVisit, que de
    - **Relação:** A API se conecta ao banco de dados para salvar ou recuperar informações.
 
 ## Diagrama de Caso de Uso
-![image](https://github.com/user-attachments/assets/3dc7c98a-a6db-4523-b048-192d0f0fa0e1)
+O diagrama de Casos de Uso está dividido em 2 diagramas, um para tratar apenas dos cadastros e o outro para a gestão das visitas.
+
+### UC: Cadastros:
+![UC - cadastros](https://github.com/user-attachments/assets/b8baeceb-592a-4d00-ace7-bd5abfb5ba9b)
+
+### UC: Gestão das Visitas Técnicas:
+![UC - gestão](https://github.com/user-attachments/assets/c027f875-903f-4a65-8abd-34af7e26e28c)
 
 ## **Modelo Entidade-Relacional (MER)**
 ![image](https://github.com/user-attachments/assets/af3ee41f-d503-407a-956c-117653628732)
